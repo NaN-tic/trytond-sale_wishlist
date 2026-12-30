@@ -61,3 +61,13 @@ msgstr "Venda llista desitjos"
 msgctxt "view:sale.wishlist:"
 msgid "Wish List"
 msgstr "Llista desitjos"
+
+msgctxt "model:ir.message,text:add_party"
+msgid "Add a party in wishlist ID \"%(wishlist)s\"."
+msgstr ""
+"Afegeix un tercer a la llista de desitjos amb identificador "
+"\"%(wishlist)s\"."
+
+msgctxt "model:sale.wishlist,string:"
+msgid "Sale Wishlist"
+msgstr "Llista de desitjos de venda"
